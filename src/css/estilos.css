@@ -1,0 +1,99 @@
+body{
+    font-family: 'Oxanium', Arial ,Helvetica, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+
+}
+
+body::before{
+    content: '';
+    background-image: url('../images/bg-desktop.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.1;
+    
+}
+
+.cabecalho{
+    display: flex;
+    justify-content: center;
+}
+
+.selecao-de-personagens {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: calc(100vh - 296px);
+   gap: 30px; 
+
+}
+
+.selecao-de-personagens .personagens 
+.lista-de-personagens{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 585px;
+ 
+}
+
+.selecao-de-personagens .personagens 
+.titulo{
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-align: center;
+    border-bottom: 2px solid #47f4ff;
+    margin-bottom: 20px;
+    
+}
+
+.selecao-de-personagens .personagens 
+.lista-de-personagens .personagem.selecionado{
+    box-shadow: 0px 0px 24px 5px #0271f7;
+}
+
+
+.selecao-de-personagens .personagem-selecionado{
+    max-height: 530px;
+    text-align: center;
+
+}
+
+
+.selecao-de-personagens .personagem-selecionado 
+.personagem-grande{
+    width: 429px;
+    height: 429px;
+}
+
+.selecao-de-personagens .personagem-selecionado
+.nome-personagem{
+    font-size: 15px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #47f4ff;
+}
+
+.selecao-de-personagens .personagem-selecionado 
+.descricao-personagem{
+    line-height: 22px;
+    text-align: center;
+    width: 420px;
+    margin-top: 20px;
+
+}
+
+
+
+
+
+
+
+
